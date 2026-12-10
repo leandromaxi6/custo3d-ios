@@ -1,0 +1,41 @@
+{
+  "name": "Custo 3D",
+  "identifier": "br.custo3d.source",
+  "subtitle": "App Custo 3D para iPhone e iPad",
+  "iconURL": "https://raw.githubusercontent.com/leandromaxi6/custo3d-ios/main/icon.png",
+  "website": "https://github.com/leandromaxi6/custo3d-ios",
+  "tintColor": "#4fd1c5",
+  "apps": [
+    {
+      "name": "Custo 3D",
+      "bundleIdentifier": "br.custo3d.app",
+      "developerName": "Custo 3D",
+      "subtitle": "Custos, preços e pedidos de impressão 3D",
+      "localizedDescription": "Calcule o custo e o preço de venda das suas impressões 3D, controle carretéis, kits, clientes e pedidos. Sincroniza com o Custo 3D do PC pela conta na nuvem.",
+      "iconURL": "https://raw.githubusercontent.com/leandromaxi6/custo3d-ios/main/icon.png",
+      "tintColor": "#4fd1c5",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "10400",
+          "date": "2026-12-10T19:02:13.505Z",
+          "localizedDescription": "- Data: 10/12/2026\n- Entregáveis: `Custo 3D Setup 1.4.0.exe`, `Custo3D-portable.exe` e `Custo3D-Android-1.4.0.apk`\n\n\n\n- [x] Conta na nuvem (Firebase): sincroniza PC, celular e tablet de qualquer lugar com internet\n  - Conta com qualquer e-mail e senha, com opção \"Esqueci minha senha\"\n  - Sincroniza ao abrir, a cada 30 segundos e ao sair da janela; sem internet continua funcionando\n  - Backup antes de receber dados e escolha de versão quando os dois lados mudaram\n  - Dados compactados e divididos em pedaços (fotos grandes funcionam); conferência de integridade no download\n  - Cada conta só acessa os próprios dados (regras em `firebase/firestore.rules`)\n- [x] Com a conta na nuvem ativa, a sincronização por pasta é desligada e o Wi-Fi do PC passa a servir só para atualizar o app Android\n\n---",
+          "downloadURL": "https://github.com/leandromaxi6/custo3d-ios/releases/download/v1.4.0/Custo3D-iOS-1.4.0.ipa",
+          "size": 3069261,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Para conectar ao Custo 3D do seu PC pelo Wi-Fi e receber atualizações do programa.",
+          "NSCameraUsageDescription": "Para tirar fotos dos produtos.",
+          "NSPhotoLibraryUsageDescription": "Para escolher fotos dos produtos."
+        }
+      }
+    }
+  ],
+  "news": []
+}
