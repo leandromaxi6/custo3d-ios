@@ -18,6 +18,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "10500",
+          "date": "2026-12-11T00:10:01.498Z",
+          "localizedDescription": "- Data: 10/12/2026\n- Entregáveis: `Custo 3D Setup 1.5.0.exe`, `Custo 3D 1.5.0.msi`, `Custo3D-portable.exe`, `Custo3D-Android-1.5.0.apk` e `Custo3D-iOS-1.5.0.ipa`\n\n\n\n- [x] App para iPhone e iPad: mesmo app do Android, instalado pelo AltStore (fonte própria) ou pelo Sideloadly, sem App Store\n- [x] Linha do produto: marque cada produto ou kit como Coleção da marca ou Personalizado\n  - Etiqueta na lista, filtro \"Todas as linhas / Coleção da marca / Personalizados / Sem linha\" e busca pelo nome da linha\n  - Coluna \"Linha\" na planilha exportada\n- [x] Instalador .msi para instalar em vários computadores (empresas), além do instalador .exe de sempre\n\n\n\n- [x] Nuvem: a cotação do dólar e a tabela de tarifas de energia agora sincronizam entre os aparelhos (antes, um aparelho sem a tabela calculava os custos com o kWh manual)\n- [x] Nuvem: ao fechar o programa no PC, as últimas alterações são enviadas antes de sair\n- [x] Nuvem: no celular, as alterações sobem assim que o app vai para segundo plano\n- [x] Tela de Produtos: os botões do topo passam para a linha de baixo quando não cabem\n\n---",
+          "downloadURL": "https://github.com/leandromaxi6/custo3d-ios/releases/download/v1.5.0/Custo3D-iOS-1.5.0.ipa",
+          "size": 3070218,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.0",
           "buildVersion": "10400",
           "date": "2026-12-10T19:02:13.505Z",
