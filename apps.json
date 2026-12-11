@@ -15,12 +15,43 @@
       "iconURL": "https://raw.githubusercontent.com/leandromaxi6/custo3d-ios/main/icon.png",
       "tintColor": "#4fd1c5",
       "category": "utilities",
-      "screenshots": [],
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/leandromaxi6/custo3d-ios/main/screenshots/1-produtos.png",
+          "width": 1290,
+          "height": 2796
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/leandromaxi6/custo3d-ios/main/screenshots/2-detalhe.png",
+          "width": 1290,
+          "height": 2796
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/leandromaxi6/custo3d-ios/main/screenshots/3-linha-do-produto.png",
+          "width": 1290,
+          "height": 2796
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/leandromaxi6/custo3d-ios/main/screenshots/4-estoque.png",
+          "width": 1290,
+          "height": 2796
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/leandromaxi6/custo3d-ios/main/screenshots/5-contabilidade.png",
+          "width": 1290,
+          "height": 2796
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/leandromaxi6/custo3d-ios/main/screenshots/6-custos.png",
+          "width": 1290,
+          "height": 2796
+        }
+      ],
       "versions": [
         {
           "version": "1.5.0",
           "buildVersion": "10500",
-          "date": "2026-12-11T00:13:43.331Z",
+          "date": "2026-12-11T00:37:07.806Z",
           "localizedDescription": "Novidades:\n\n- App para iPhone e iPad: mesmo app do Android, instalado pelo AltStore (fonte própria) ou pelo Sideloadly, sem App Store\n- Linha do produto: marque cada produto ou kit como Coleção da marca ou Personalizado\n  - Etiqueta na lista, filtro \"Todas as linhas / Coleção da marca / Personalizados / Sem linha\" e busca pelo nome da linha\n  - Coluna \"Linha\" na planilha exportada\n- Instalador .msi para instalar em vários computadores (empresas), além do instalador .exe de sempre\n\nCorreções:\n\n- Nuvem: a cotação do dólar e a tabela de tarifas de energia agora sincronizam entre os aparelhos (antes, um aparelho sem a tabela calculava os custos com o kWh manual)\n- Nuvem: ao fechar o programa no PC, as últimas alterações são enviadas antes de sair\n- Nuvem: no celular, as alterações sobem assim que o app vai para segundo plano\n- Tela de Produtos: os botões do topo passam para a linha de baixo quando não cabem",
           "downloadURL": "https://github.com/leandromaxi6/custo3d-ios/releases/download/v1.5.0/Custo3D-iOS-1.5.0.ipa",
           "size": 3070218,
