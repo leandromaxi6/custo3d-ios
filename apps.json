@@ -18,21 +18,21 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.0",
+          "buildVersion": "10400",
+          "date": "2026-12-11T00:13:31.607Z",
+          "localizedDescription": "Novidades:\n\n- Conta na nuvem (Firebase): sincroniza PC, celular e tablet de qualquer lugar com internet\n  - Conta com qualquer e-mail e senha, com opção \"Esqueci minha senha\"\n  - Sincroniza ao abrir, a cada 30 segundos e ao sair da janela; sem internet continua funcionando\n  - Backup antes de receber dados e escolha de versão quando os dois lados mudaram\n  - Dados compactados e divididos em pedaços (fotos grandes funcionam); conferência de integridade no download\n  - Cada conta só acessa os próprios dados (regras em firebase/firestore.rules)\n- Com a conta na nuvem ativa, a sincronização por pasta é desligada e o Wi-Fi do PC passa a servir só para atualizar o app Android",
+          "downloadURL": "https://github.com/leandromaxi6/custo3d-ios/releases/download/v1.4.0/Custo3D-iOS-1.4.0.ipa",
+          "size": 3069261,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "10500",
           "date": "2026-12-11T00:10:01.498Z",
           "localizedDescription": "- Data: 10/12/2026\n- Entregáveis: `Custo 3D Setup 1.5.0.exe`, `Custo 3D 1.5.0.msi`, `Custo3D-portable.exe`, `Custo3D-Android-1.5.0.apk` e `Custo3D-iOS-1.5.0.ipa`\n\n\n\n- [x] App para iPhone e iPad: mesmo app do Android, instalado pelo AltStore (fonte própria) ou pelo Sideloadly, sem App Store\n- [x] Linha do produto: marque cada produto ou kit como Coleção da marca ou Personalizado\n  - Etiqueta na lista, filtro \"Todas as linhas / Coleção da marca / Personalizados / Sem linha\" e busca pelo nome da linha\n  - Coluna \"Linha\" na planilha exportada\n- [x] Instalador .msi para instalar em vários computadores (empresas), além do instalador .exe de sempre\n\n\n\n- [x] Nuvem: a cotação do dólar e a tabela de tarifas de energia agora sincronizam entre os aparelhos (antes, um aparelho sem a tabela calculava os custos com o kWh manual)\n- [x] Nuvem: ao fechar o programa no PC, as últimas alterações são enviadas antes de sair\n- [x] Nuvem: no celular, as alterações sobem assim que o app vai para segundo plano\n- [x] Tela de Produtos: os botões do topo passam para a linha de baixo quando não cabem\n\n---",
           "downloadURL": "https://github.com/leandromaxi6/custo3d-ios/releases/download/v1.5.0/Custo3D-iOS-1.5.0.ipa",
           "size": 3070218,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.4.0",
-          "buildVersion": "10400",
-          "date": "2026-12-10T19:02:13.505Z",
-          "localizedDescription": "- Data: 10/12/2026\n- Entregáveis: `Custo 3D Setup 1.4.0.exe`, `Custo3D-portable.exe` e `Custo3D-Android-1.4.0.apk`\n\n\n\n- [x] Conta na nuvem (Firebase): sincroniza PC, celular e tablet de qualquer lugar com internet\n  - Conta com qualquer e-mail e senha, com opção \"Esqueci minha senha\"\n  - Sincroniza ao abrir, a cada 30 segundos e ao sair da janela; sem internet continua funcionando\n  - Backup antes de receber dados e escolha de versão quando os dois lados mudaram\n  - Dados compactados e divididos em pedaços (fotos grandes funcionam); conferência de integridade no download\n  - Cada conta só acessa os próprios dados (regras em `firebase/firestore.rules`)\n- [x] Com a conta na nuvem ativa, a sincronização por pasta é desligada e o Wi-Fi do PC passa a servir só para atualizar o app Android\n\n---",
-          "downloadURL": "https://github.com/leandromaxi6/custo3d-ios/releases/download/v1.4.0/Custo3D-iOS-1.4.0.ipa",
-          "size": 3069261,
           "minOSVersion": "16.0"
         }
       ],
